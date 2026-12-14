@@ -1,0 +1,14 @@
+{
+  "name": "fintrack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FinTrack — Personal Finance Management System (MERN)",
+  "scripts": {
+    "dev": "node start-dev.js",
+    "start": "node start-dev.js",
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed"
+  }
+}
