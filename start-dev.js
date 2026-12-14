@@ -5,8 +5,8 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const services = [
-  { name: 'server', cwd: path.join(__dirname, 'server'), args: ['run', 'dev'] },
-  { name: 'client', cwd: path.join(__dirname, 'client'), args: ['run', 'dev'] },
+  { name: 'server', cwd: path.join(__dirname, 'server'), command: 'npm run dev' },
+  { name: 'client', cwd: path.join(__dirname, 'client'), command: 'npm run dev' },
 ];
 
 const children = [];
@@ -36,7 +36,6 @@ function killChild(child) {
   if (process.platform === 'win32') {
     spawn('taskkill', ['/pid', String(child.pid), '/T', '/F'], {
       stdio: 'ignore',
-      shell: true,
     });
   } else {
     child.kill('SIGTERM');
@@ -53,7 +52,7 @@ function shutdown(exitCode = 0) {
 }
 
 for (const svc of services) {
-  const child = spawn('npm', svc.args, {
+  const child = spawn(svc.command, {
     cwd: svc.cwd,
     shell: true,
     stdio: ['inherit', 'pipe', 'pipe'],
