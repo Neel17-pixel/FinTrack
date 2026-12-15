@@ -10,7 +10,7 @@
 
 ## 🌐 Live Demo
 
-**Try StudyMate:** [https://fintrack-mu-three.vercel.app/](https://fintrack-mu-three.vercel.app/)
+**Try FinTrack:** [https://fintrack-mu-three.vercel.app/](https://fintrack-mu-three.vercel.app/)
 
 > **FinTrack** is a modern, light-theme personal finance management SaaS application built on the MERN stack with **MongoDB Atlas** cloud persistence. Designed for clarity across desktop, tablet, and mobile screens, FinTrack helps users track income and expenses, enforce monthly category budgets with overspending alerts, fund long-term savings goals, and inspect multi-month financial analytics.
 
